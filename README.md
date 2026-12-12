@@ -8,11 +8,11 @@
 
 <img src="assets/h-about.svg" width="100%" alt="cat ./about.md" />
 
-- 🎓 4th-semester **Software Engineering** student @ UNIGRAN — 19 y/o, Mato Grosso do Sul, Brazil 🇧🇷
+- 🎓 5th-semester **Software Engineering** student @ UNIGRAN — 19 y/o, Mato Grosso do Sul, Brazil 🇧🇷
 - 🧩 **Problem-driven development** — Crafting secure and efficient solutions with the best tools for the job
 - 🛠️ I build **projects that solve problems from my own daily life**
 - 🤖 Learning to use **AI as a force multiplier** in development
-- 📚 Taking **CS50 (Harvard)**, learning from experienced engineers, applying good practices everywhere I can
+- 🏅 Completed **CS50x (Harvard)** — still learning from experienced engineers and applying good practices everywhere I can
 
 <br>
 
